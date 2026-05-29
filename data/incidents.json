@@ -1,0 +1,82 @@
+[
+  {
+    "IncidentID": 1,
+    "EmployeeID": 1,
+    "EmployeeName": "Nh\u00E2n vi\u00EAn",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Description": "gh\u1EBF h\u1ECFng\n",
+    "ReportedAt": "2026-05-06T08:37:50.2589767+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 2,
+    "EmployeeID": 1,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Description": "m\u00E1y chi\u1EBFu h\u1ECFng",
+    "ReportedAt": "2026-05-13T09:49:38.4647779+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 3,
+    "EmployeeID": 1,
+    "EmployeeName": "QU\u00C2N",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Description": "H\u1ECENG M\u00C1Y CHI\u1EBEU\n",
+    "ReportedAt": "2026-05-13T16:53:50.5223997+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 4,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Description": "h\u1ECFng m\u00E1y chi\u1EBFu",
+    "ReportedAt": "2026-05-27T08:52:51.516914+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 5,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 6,
+    "RoomName": "gjkgj",
+    "Description": "h\u1ECFng loa b\u1EA5t ng\u1EDD\n",
+    "ReportedAt": "2026-05-27T09:28:09.0675321+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 6,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 4,
+    "RoomName": "Ph\u00F2ng 4 - IMAX",
+    "Description": "h\u1ECFng \u0111i\u1EC1u h\u00F2a\n",
+    "ReportedAt": "2026-05-27T15:19:39.4025248+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 7,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Description": "h\u1ECFng m\u00E1y chi\u1EBFu",
+    "ReportedAt": "2026-05-27T15:39:42.2806963+07:00",
+    "Status": "Resolved"
+  },
+  {
+    "IncidentID": 8,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "RoomID": 2,
+    "RoomName": "Ph\u00F2ng 2 - Standard",
+    "Description": "h\u1ECFng \u0111i\u1EC1u h\u00F2a",
+    "ReportedAt": "2026-05-27T15:42:21.9294163+07:00",
+    "Status": "Resolved"
+  }
+]

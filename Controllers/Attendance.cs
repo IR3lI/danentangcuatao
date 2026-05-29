@@ -4,6 +4,10 @@ using System.Security.Claims;
 using System.Text.Json;
 using danentang.Services;
 
+/// <summary>
+/// Controller quản lý chấm công nhân viên (Check-in / Check-out).
+/// Yêu cầu xác thực JWT để sử dụng.
+/// </summary>
 [Route("api/[controller]")]
 [ApiController]
 [Authorize]
@@ -12,12 +16,16 @@ public class AttendanceController : ControllerBase
     private readonly JsonFileService _fileService;
     private readonly string _path = "attendance.json";
 
-    // Tiêm Service vào đây
     public AttendanceController(JsonFileService fileService)
     {
         _fileService = fileService;
     }
 
+    /// <summary>
+    /// POST: api/attendance/check-in
+    /// Ghi nhận thời điểm nhân viên bắt đầu ca làm việc.
+    /// Kiểm tra nếu nhân viên chưa check-out ca trước thì không cho check-in.
+    /// </summary>
     [HttpPost("check-in")]
     public IActionResult CheckIn([FromBody] CheckInRequest request)
     {
@@ -46,6 +54,11 @@ public class AttendanceController : ControllerBase
         return Ok(entry);
     }
 
+    /// <summary>
+    /// POST: api/attendance/check-out
+    /// Ghi nhận thời điểm nhân viên kết thúc ca làm việc.
+    /// Tự động tính tổng số giờ làm việc dựa trên thời gian check-in và check-out.
+    /// </summary>
     [HttpPost("check-out")]
     public IActionResult CheckOut()
     {

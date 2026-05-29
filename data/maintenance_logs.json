@@ -1,0 +1,72 @@
+[
+  {
+    "LogID": 1,
+    "RequestID": 1,
+    "EmployeeID": 3,
+    "EmployeeName": "Tr\u1EA7n V\u0103n B",
+    "ActionTaken": "Inspected",
+    "Notes": "Ki\u1EC3m tra ph\u00E1t hi\u1EC7n van n\u01B0\u1EDBc b\u1ECB h\u1ECFng, c\u1EA7n thay th\u1EBF",
+    "IsResolved": false,
+    "Timestamp": "2026-04-27T15:00:00"
+  },
+  {
+    "LogID": 2,
+    "RequestID": 4,
+    "EmployeeID": 1,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "Repaired",
+    "Notes": "\u0111\u00E3 s\u1EEDa",
+    "IsResolved": false,
+    "Timestamp": "2026-05-13T09:48:04.4694443+07:00"
+  },
+  {
+    "LogID": 3,
+    "RequestID": 1,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "Replaced",
+    "Notes": "kh\u00F4ng d\u00F9ng \u0111\u01B0\u1EE3c n\u1EEFa ph\u1EA3i thay ",
+    "IsResolved": false,
+    "Timestamp": "2026-05-27T08:57:49.6484397+07:00"
+  },
+  {
+    "LogID": 4,
+    "RequestID": 11,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "Inspected",
+    "Notes": "\u0111ang test \u0111\u1ED3 m\u1EDBi",
+    "IsResolved": false,
+    "Timestamp": "2026-05-27T08:58:12.0685366+07:00"
+  },
+  {
+    "LogID": 5,
+    "RequestID": 15,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "Replaced",
+    "Notes": "\u0111\u00E9o s\u1EEDa \u0111\u01B0\u1EE3c \u0111\u00E2u thay \u0111i",
+    "IsResolved": false,
+    "Timestamp": "2026-05-27T15:20:58.1595471+07:00"
+  },
+  {
+    "LogID": 6,
+    "RequestID": 14,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "UsedSpare",
+    "Notes": "d\u00F9ng \u0111\u1ED3 d\u1EF1 ph\u00F2ng",
+    "IsResolved": false,
+    "Timestamp": "2026-05-27T15:28:51.7657217+07:00"
+  },
+  {
+    "LogID": 7,
+    "RequestID": 16,
+    "EmployeeID": 4,
+    "EmployeeName": "Tai khoan Test",
+    "ActionTaken": "Repaired",
+    "Notes": "\u0111\u00E3 s\u1EEDa ch\u1EEFa ",
+    "IsResolved": false,
+    "Timestamp": "2026-05-27T15:40:40.8836095+07:00"
+  }
+]

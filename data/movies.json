@@ -1,0 +1,86 @@
+[
+  {
+    "MovieID": 1,
+    "Title": "Avengers: Doomsday",
+    "Duration": 150,
+    "ReleaseDate": "2026-04-25T00:00:00",
+    "EndDate": "2026-06-25T00:00:00",
+    "TrailerURL": "https://youtube.com/watch?v=example1",
+    "Status": "NowShowing",
+    "PosterURL": "",
+    "Genre": "H\u00E0nh \u0111\u1ED9ng, Si\u00EAu anh h\u00F9ng",
+    "Description": "C\u00E1c si\u00EAu anh h\u00F9ng Avengers \u0111\u1ED1i \u0111\u1EA7u v\u1EDBi Doctor Doom."
+  },
+  {
+    "MovieID": 2,
+    "Title": "L\u1EADt M\u1EB7t 9",
+    "Duration": 130,
+    "ReleaseDate": "2026-04-28T00:00:00",
+    "EndDate": "2026-06-28T00:00:00",
+    "TrailerURL": "https://youtube.com/watch?v=example2",
+    "Status": "NowShowing",
+    "PosterURL": "",
+    "Genre": "H\u00E0nh \u0111\u1ED9ng, T\u00E2m l\u00FD",
+    "Description": "Ph\u1EA7n m\u1EDBi nh\u1EA5t trong lo\u1EA1t phim L\u1EADt M\u1EB7t c\u1EE7a L\u00FD H\u1EA3i."
+  },
+  {
+    "MovieID": 3,
+    "Title": "Inside Out 3",
+    "Duration": 105,
+    "ReleaseDate": "2026-05-15T00:00:00",
+    "EndDate": "2026-07-15T00:00:00",
+    "TrailerURL": "https://youtube.com/watch?v=example3",
+    "Status": "ComingSoon",
+    "PosterURL": "",
+    "Genre": "Ho\u1EA1t h\u00ECnh, Gia \u0111\u00ECnh",
+    "Description": "Riley b\u01B0\u1EDBc v\u00E0o tu\u1ED5i tr\u01B0\u1EDFng th\u00E0nh v\u1EDBi nh\u1EEFng c\u1EA3m x\u00FAc m\u1EDBi."
+  },
+  {
+    "MovieID": 4,
+    "Title": "Mission Impossible: Final Reckoning",
+    "Duration": 165,
+    "ReleaseDate": "2026-05-01T00:00:00",
+    "EndDate": "2026-07-01T00:00:00",
+    "TrailerURL": "",
+    "Status": "Ended",
+    "PosterURL": "",
+    "Genre": "H\u00E0nh \u0111\u1ED9ng, Phi\u00EAu l\u01B0u",
+    "Description": "Tom Cruise trong ph\u1EA7n cu\u1ED1i c\u00F9ng c\u1EE7a lo\u1EA1t MI."
+  },
+  {
+    "MovieID": 5,
+    "Title": "Doraemon: Nobita v\u00E0 V\u00F9ng \u0111\u1EA5t m\u1EDBi",
+    "Duration": 95,
+    "ReleaseDate": "2026-03-15T00:00:00",
+    "EndDate": "2026-04-30T00:00:00",
+    "TrailerURL": "",
+    "Status": "Ended",
+    "PosterURL": "",
+    "Genre": "Ho\u1EA1t h\u00ECnh",
+    "Description": "Nobita c\u00F9ng Doraemon kh\u00E1m ph\u00E1 v\u00F9ng \u0111\u1EA5t b\u00ED \u1EA9n."
+  },
+  {
+    "MovieID": 6,
+    "Title": "phim s\u1EAFp chi\u1EC1u ",
+    "Duration": 120,
+    "ReleaseDate": "2026-05-13T00:00:00",
+    "EndDate": "2026-06-13T00:00:00",
+    "TrailerURL": "",
+    "Status": "NowShowing",
+    "PosterURL": "",
+    "Genre": "test",
+    "Description": "phim n\u00E0y d\u00F9ng \u0111\u1EC3 test\n"
+  },
+  {
+    "MovieID": 8,
+    "Title": "x\u00E1dasdasd",
+    "Duration": 123,
+    "ReleaseDate": "2026-05-13T00:00:00",
+    "EndDate": "2026-05-14T00:00:00",
+    "TrailerURL": "",
+    "Status": "NowShowing",
+    "PosterURL": "",
+    "Genre": "test",
+    "Description": ""
+  }
+]
