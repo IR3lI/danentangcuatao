@@ -116,6 +116,8 @@ CREATE TABLE InventoryStock (
 -- Thứ tự tạo bảng đảm bảo không vi phạm khóa ngoại:
 --   Movies -> Rooms -> Seats -> Showtimes -> Bookings
 -- =============================================================
+-- Tạo database và sử dụng
+
 
 -- 12. Bảng Phim (Movies)
 -- Lưu thông tin phim: tên, thời lượng, ngày phát hành/kết thúc, trạng thái.
@@ -290,3 +292,146 @@ LEFT JOIN Bookings b
 -- =============================================================
 -- KẾT THÚC SCHEMA RẠP CHIẾU PHIM
 -- =============================================================
+
+-- =============================================================
+-- MODULE: QUẢN LÝ THIẾT BỊ, KHO, BẢO TRÌ, ĐIỂM DANH, AUTH
+-- =============================================================
+
+-- Bảng Users (dành riêng cho authcontroller thay vì dùng UserAccount/CinemaUsers để tránh break logic cũ)
+CREATE TABLE IF NOT EXISTS Users (
+    Id INT PRIMARY KEY AUTO_INCREMENT,
+    Email VARCHAR(255) NOT NULL UNIQUE,
+    PasswordHash VARCHAR(255) NOT NULL,
+    FullName VARCHAR(150) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng RefreshTokens
+CREATE TABLE IF NOT EXISTS RefreshTokens (
+    Token VARCHAR(255) PRIMARY KEY,
+    UserId INT NOT NULL,
+    ExpiresAt DATETIME NOT NULL,
+    CreatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    IsRevoked TINYINT(1) NOT NULL DEFAULT 0,
+    FOREIGN KEY (UserId) REFERENCES Users(Id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng Attendances
+CREATE TABLE IF NOT EXISTS Attendances (
+    AttendanceID INT PRIMARY KEY AUTO_INCREMENT,
+    EmployeeID INT NOT NULL,
+    ShiftID INT NOT NULL,
+    CheckInTime DATETIME NOT NULL,
+    CheckOutTime DATETIME DEFAULT NULL,
+    CheckInMethod VARCHAR(50) DEFAULT 'QR',
+    TotalHours DECIMAL(5,2) DEFAULT 0.00
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng Equipments
+CREATE TABLE IF NOT EXISTS Equipments (
+    EquipmentID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentName VARCHAR(255) NOT NULL,
+    Category VARCHAR(100) DEFAULT NULL,
+    TechnicalSpecs TEXT DEFAULT NULL,
+    Manufacturer VARCHAR(150) DEFAULT NULL,
+    Unit VARCHAR(50) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng EquipmentSchedules
+CREATE TABLE IF NOT EXISTS EquipmentSchedules (
+    ScheduleID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentID INT NOT NULL,
+    EquipmentName VARCHAR(255) DEFAULT NULL,
+    LastMaintenanceDate DATETIME DEFAULT NULL,
+    NextMaintenanceDate DATETIME DEFAULT NULL,
+    MaintenanceIntervalDays INT DEFAULT 90,
+    WarrantyExpiry DATETIME DEFAULT NULL,
+    ShelfLifeExpiry DATETIME DEFAULT NULL,
+    FOREIGN KEY (EquipmentID) REFERENCES Equipments(EquipmentID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng EquipmentStorages
+CREATE TABLE IF NOT EXISTS EquipmentStorages (
+    StorageID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentID INT NOT NULL,
+    CurrentQuantity INT DEFAULT 0,
+    ConditionStatus VARCHAR(50) DEFAULT 'Good',
+    MinRequiredQuantity INT DEFAULT 1,
+    WarehouseLocation VARCHAR(255) DEFAULT NULL,
+    FOREIGN KEY (EquipmentID) REFERENCES Equipments(EquipmentID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng Incidents
+CREATE TABLE IF NOT EXISTS Incidents (
+    IncidentID INT PRIMARY KEY AUTO_INCREMENT,
+    EmployeeID INT NOT NULL,
+    EmployeeName VARCHAR(150) DEFAULT NULL,
+    RoomID INT NOT NULL,
+    RoomName VARCHAR(100) DEFAULT NULL,
+    Description TEXT DEFAULT NULL,
+    ReportedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    Status VARCHAR(50) DEFAULT 'Open',
+    FOREIGN KEY (RoomID) REFERENCES Rooms(RoomID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng InventoryChecks
+CREATE TABLE IF NOT EXISTS InventoryChecks (
+    CheckID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentID INT NOT NULL,
+    EquipmentName VARCHAR(255) DEFAULT NULL,
+    SystemQuantity INT DEFAULT 0,
+    ActualQuantity INT DEFAULT 0,
+    Discrepancy INT DEFAULT 0,
+    Notes TEXT DEFAULT NULL,
+    CheckedByEmployeeID INT NOT NULL,
+    CheckedByName VARCHAR(150) DEFAULT NULL,
+    CheckDate DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (EquipmentID) REFERENCES Equipments(EquipmentID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng MaintenanceRequests
+CREATE TABLE IF NOT EXISTS MaintenanceRequests (
+    RequestID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentID INT NOT NULL,
+    EquipmentName VARCHAR(255) DEFAULT NULL,
+    ReportedByEmployeeID INT DEFAULT NULL,
+    ReportedByName VARCHAR(150) NOT NULL,
+    AssignedToEmployeeID INT DEFAULT NULL,
+    AssignedToName VARCHAR(150) DEFAULT NULL,
+    RequestType VARCHAR(50) DEFAULT 'Scheduled',
+    Description TEXT DEFAULT NULL,
+    Priority VARCHAR(50) DEFAULT 'Normal',
+    Status VARCHAR(50) DEFAULT 'Pending',
+    IncidentID INT DEFAULT NULL,
+    CreatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CompletedAt DATETIME DEFAULT NULL,
+    FOREIGN KEY (EquipmentID) REFERENCES Equipments(EquipmentID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng MaintenanceLogs
+CREATE TABLE IF NOT EXISTS MaintenanceLogs (
+    LogID INT PRIMARY KEY AUTO_INCREMENT,
+    RequestID INT NOT NULL,
+    EmployeeID INT NOT NULL,
+    EmployeeName VARCHAR(150) DEFAULT NULL,
+    ActionTaken VARCHAR(100) DEFAULT NULL,
+    Notes TEXT DEFAULT NULL,
+    IsResolved TINYINT(1) DEFAULT 0,
+    Timestamp DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (RequestID) REFERENCES MaintenanceRequests(RequestID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Bảng StockTransactions
+CREATE TABLE IF NOT EXISTS StockTransactions (
+    TransactionID INT PRIMARY KEY AUTO_INCREMENT,
+    EquipmentID INT NOT NULL,
+    EquipmentName VARCHAR(255) DEFAULT NULL,
+    TransactionType VARCHAR(50) DEFAULT 'Import',
+    Quantity INT DEFAULT 0,
+    UnitPrice DECIMAL(12,2) DEFAULT 0.00,
+    Supplier VARCHAR(255) DEFAULT NULL,
+    EmployeeID INT NOT NULL,
+    EmployeeName VARCHAR(150) DEFAULT NULL,
+    Reason TEXT DEFAULT NULL,
+    TransactionDate DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (EquipmentID) REFERENCES Equipments(EquipmentID) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -315,3 +315,46 @@
 2026-05-29 22:26:44,526 [INFO]   Seats                | Thêm mới:  180 | Cập nhật:    0 | Lỗi:   0
 2026-05-29 22:26:44,526 [INFO]   Showtimes            | Thêm mới:   11 | Cập nhật:    0 | Lỗi:   0
 2026-05-29 22:26:44,526 [INFO] Đồng bộ hoàn tất, không có lỗi.
+2026-06-02 15:42:55,324 [INFO] Kết nối tới MySQL Server: root@localhost:3306
+2026-06-02 15:42:55,454 [INFO] Đang kiểm tra và tạo database `QuanLyKho` nếu chưa có...
+2026-06-02 15:42:55,459 [INFO] ✓ Sử dụng database `QuanLyKho`.
+2026-06-02 15:42:55,459 [INFO] Đang tự động khởi tạo cấu trúc bảng từ database.sql...
+2026-06-02 15:42:55,548 [INFO] ✓ Khởi tạo/Cập nhật cấu trúc bảng thành công.
+2026-06-02 15:42:55,548 [INFO] Đồng bộ Movies: 7 bản ghi...
+2026-06-02 15:42:55,567 [INFO] ✓ Commit Movies thành công.
+2026-06-02 15:42:55,567 [INFO] Đồng bộ Rooms: 7 bản ghi...
+2026-06-02 15:42:55,577 [INFO] ✓ Commit Rooms thành công.
+2026-06-02 15:42:55,577 [INFO] Đồng bộ Seats: 180 bản ghi...
+2026-06-02 15:42:55,612 [INFO] ✓ Commit Seats thành công.
+2026-06-02 15:42:55,612 [INFO] Đồng bộ Showtimes: 11 bản ghi...
+2026-06-02 15:42:55,625 [INFO] ✓ Commit Showtimes thành công.
+2026-06-02 15:42:55,625 [INFO] Đồng bộ Bookings: 35 bản ghi...
+2026-06-02 15:42:55,645 [INFO] ✓ Commit Bookings thành công.
+2026-06-02 15:42:55,646 [INFO] Đã đóng kết nối database.
+2026-06-02 15:42:55,646 [INFO] ============================================================
+2026-06-02 15:42:55,646 [INFO] KẾT QUẢ ĐỒNG BỘ DỮ LIỆU
+2026-06-02 15:42:55,646 [INFO] ============================================================
+2026-06-02 15:42:55,646 [INFO]   Bookings             | Thêm mới:    0 | Cập nhật:   19 | Lỗi:   0
+2026-06-02 15:42:55,646 [INFO] Đồng bộ hoàn tất, không có lỗi.
+2026-06-02 16:22:30,892 [INFO] Kết nối tới MySQL Server: root@localhost:3306
+2026-06-02 16:22:31,130 [INFO] Đang kiểm tra và tạo database `QuanLyKho` nếu chưa có...
+2026-06-02 16:22:31,133 [INFO] ✓ Sử dụng database `QuanLyKho`.
+2026-06-02 16:22:31,134 [INFO] Đang tự động khởi tạo cấu trúc bảng từ database.sql...
+2026-06-02 16:22:31,522 [INFO] ✓ Khởi tạo/Cập nhật cấu trúc bảng thành công.
+2026-06-02 16:22:31,523 [INFO] Đồng bộ Movies: 7 bản ghi...
+2026-06-02 16:22:31,534 [INFO] ✓ Commit Movies thành công.
+2026-06-02 16:22:31,534 [INFO] Đồng bộ Rooms: 7 bản ghi...
+2026-06-02 16:22:31,536 [INFO] ✓ Commit Rooms thành công.
+2026-06-02 16:22:31,536 [INFO] Đồng bộ Seats: 180 bản ghi...
+2026-06-02 16:22:31,566 [INFO] ✓ Commit Seats thành công.
+2026-06-02 16:22:31,566 [INFO] Đồng bộ Showtimes: 11 bản ghi...
+2026-06-02 16:22:31,568 [INFO] ✓ Commit Showtimes thành công.
+2026-06-02 16:22:31,569 [INFO] Đồng bộ Bookings: 35 bản ghi...
+2026-06-02 16:22:31,580 [INFO] ✓ Commit Bookings thành công.
+2026-06-02 16:22:31,581 [INFO] Đã đóng kết nối database.
+2026-06-02 16:22:31,581 [INFO] ============================================================
+2026-06-02 16:22:31,581 [INFO] KẾT QUẢ ĐỒNG BỘ DỮ LIỆU
+2026-06-02 16:22:31,581 [INFO] ============================================================
+2026-06-02 16:22:31,582 [INFO]   Bookings             | Thêm mới:    0 | Cập nhật:   19 | Lỗi:   0
+2026-06-02 16:22:31,582 [INFO]   Movies               | Thêm mới:    0 | Cập nhật:    1 | Lỗi:   0
+2026-06-02 16:22:31,582 [INFO] Đồng bộ hoàn tất, không có lỗi.
