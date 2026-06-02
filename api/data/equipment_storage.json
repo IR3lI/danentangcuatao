@@ -1,0 +1,114 @@
+[
+  {
+    "StorageID": 1,
+    "EquipmentID": 1,
+    "CurrentQuantity": 10,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 6,
+    "WarehouseLocation": "Kho A - T\u1EA7ng 2"
+  },
+  {
+    "StorageID": 2,
+    "EquipmentID": 2,
+    "CurrentQuantity": 15,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 10,
+    "WarehouseLocation": "Kho A - T\u1EA7ng 2"
+  },
+  {
+    "StorageID": 3,
+    "EquipmentID": 3,
+    "CurrentQuantity": 5,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 20,
+    "WarehouseLocation": "Kho B - T\u1EA7ng 1"
+  },
+  {
+    "StorageID": 4,
+    "EquipmentID": 4,
+    "CurrentQuantity": 3,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 10,
+    "WarehouseLocation": "Kho A - T\u1EA7ng 2"
+  },
+  {
+    "StorageID": 5,
+    "EquipmentID": 5,
+    "CurrentQuantity": 8,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 2,
+    "WarehouseLocation": "Kho C - Qu\u1EA7y"
+  },
+  {
+    "StorageID": 6,
+    "EquipmentID": 6,
+    "CurrentQuantity": 1,
+    "ConditionStatus": "NeedMaintenance",
+    "MinRequiredQuantity": 2,
+    "WarehouseLocation": "Kho C - Qu\u1EA7y"
+  },
+  {
+    "StorageID": 7,
+    "EquipmentID": 7,
+    "CurrentQuantity": 4,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 4,
+    "WarehouseLocation": "Kho A - T\u1EA7ng 2"
+  },
+  {
+    "StorageID": 8,
+    "EquipmentID": 8,
+    "CurrentQuantity": 1,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 2,
+    "WarehouseLocation": "Kho B - T\u1EA7ng 1"
+  },
+  {
+    "StorageID": 9,
+    "EquipmentID": 9,
+    "CurrentQuantity": 2,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 3,
+    "WarehouseLocation": "Kho D - K\u1EF9 thu\u1EADt"
+  },
+  {
+    "StorageID": 10,
+    "EquipmentID": 10,
+    "CurrentQuantity": 12,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 30,
+    "WarehouseLocation": "Kho B - T\u1EA7ng 1"
+  },
+  {
+    "StorageID": 11,
+    "EquipmentID": 11,
+    "CurrentQuantity": 0,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 1,
+    "WarehouseLocation": "Kho ch\u00EDnh"
+  },
+  {
+    "StorageID": 12,
+    "EquipmentID": 12,
+    "CurrentQuantity": 0,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 1,
+    "WarehouseLocation": "Kho ch\u00EDnh"
+  },
+  {
+    "StorageID": 13,
+    "EquipmentID": 13,
+    "CurrentQuantity": 0,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 1,
+    "WarehouseLocation": "Kho ch\u00EDnh"
+  },
+  {
+    "StorageID": 14,
+    "EquipmentID": 14,
+    "CurrentQuantity": 0,
+    "ConditionStatus": "Good",
+    "MinRequiredQuantity": 1,
+    "WarehouseLocation": "Kho ch\u00EDnh"
+  }
+]

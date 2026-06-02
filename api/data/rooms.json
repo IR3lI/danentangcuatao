@@ -1,0 +1,44 @@
+[
+  {
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "Capacity": 84,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 2,
+    "RoomName": "Ph\u00F2ng 2 - Standard",
+    "Capacity": 96,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 3,
+    "RoomName": "Ph\u00F2ng 3 - VIP",
+    "Capacity": 48,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 4,
+    "RoomName": "Ph\u00F2ng 4 - IMAX",
+    "Capacity": 120,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 5,
+    "RoomName": "Ph\u00F2ng 5 - Standard",
+    "Capacity": 96,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 6,
+    "RoomName": "gjkgj",
+    "Capacity": 25,
+    "RoomStatus": "Active"
+  },
+  {
+    "RoomID": 7,
+    "RoomName": "hhh",
+    "Capacity": 100,
+    "RoomStatus": "Active"
+  }
+]

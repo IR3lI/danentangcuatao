@@ -1,0 +1,101 @@
+[
+  {
+    "ShowtimeID": 1,
+    "MovieID": 1,
+    "MovieTitle": "Avengers: Doomsday",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-20T09:00:00",
+    "EndTime": "2026-05-20T11:30:00"
+  },
+  {
+    "ShowtimeID": 2,
+    "MovieID": 2,
+    "MovieTitle": "L\u1EADt M\u1EB7t 9",
+    "RoomID": 2,
+    "RoomName": "Ph\u00F2ng 2 - Standard",
+    "StartTime": "2026-05-20T09:30:00",
+    "EndTime": "2026-05-20T11:40:00"
+  },
+  {
+    "ShowtimeID": 3,
+    "MovieID": 1,
+    "MovieTitle": "Avengers: Doomsday",
+    "RoomID": 3,
+    "RoomName": "Ph\u00F2ng 3 - VIP",
+    "StartTime": "2026-05-20T13:00:00",
+    "EndTime": "2026-05-20T15:30:00"
+  },
+  {
+    "ShowtimeID": 4,
+    "MovieID": 5,
+    "MovieTitle": "Doraemon: Nobita v\u00E0 V\u00F9ng \u0111\u1EA5t m\u1EDBi",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-20T14:00:00",
+    "EndTime": "2026-05-20T15:35:00"
+  },
+  {
+    "ShowtimeID": 5,
+    "MovieID": 2,
+    "MovieTitle": "L\u1EADt M\u1EB7t 9",
+    "RoomID": 2,
+    "RoomName": "Ph\u00F2ng 2 - Standard",
+    "StartTime": "2026-05-21T16:00:00",
+    "EndTime": "2026-05-21T18:10:00"
+  },
+  {
+    "ShowtimeID": 6,
+    "MovieID": 1,
+    "MovieTitle": "Avengers: Doomsday",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-20T19:00:00",
+    "EndTime": "2026-05-20T21:30:00"
+  },
+  {
+    "ShowtimeID": 7,
+    "MovieID": 2,
+    "MovieTitle": "L\u1EADt M\u1EB7t 9",
+    "RoomID": 3,
+    "RoomName": "Ph\u00F2ng 3 - VIP",
+    "StartTime": "2026-05-21T20:00:00",
+    "EndTime": "2026-05-21T22:10:00"
+  },
+  {
+    "ShowtimeID": 8,
+    "MovieID": 3,
+    "MovieTitle": "Inside Out 3",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-21T11:00:00",
+    "EndTime": "2026-05-21T13:00:00"
+  },
+  {
+    "ShowtimeID": 9,
+    "MovieID": 6,
+    "MovieTitle": "phim s\u1EAFp chi\u1EC1u ",
+    "RoomID": 3,
+    "RoomName": "Ph\u00F2ng 3 - VIP",
+    "StartTime": "2026-05-21T06:03:00",
+    "EndTime": "2026-05-21T08:18:00"
+  },
+  {
+    "ShowtimeID": 10,
+    "MovieID": 4,
+    "MovieTitle": "Mission Impossible: Final Reckoning",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-21T16:19:00",
+    "EndTime": "2026-05-21T19:19:00"
+  },
+  {
+    "ShowtimeID": 11,
+    "MovieID": 6,
+    "MovieTitle": "phim s\u1EAFp chi\u1EC1u ",
+    "RoomID": 1,
+    "RoomName": "Ph\u00F2ng 1 - Standard",
+    "StartTime": "2026-05-19T21:00:00",
+    "EndTime": "2026-05-19T23:15:00"
+  }
+]

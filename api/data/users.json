@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Email": "admin@test.com",
+    "PasswordHash": "$2a$11$6nre.Mkk.SRuHpRDDCcujO6bHkNwSoHapURiARqhWd3R.Vl9IhXwC",
+    "FullName": "admin"
+  },
+  {
+    "Id": 2,
+    "Email": "tien@test.com",
+    "PasswordHash": "$2a$11$VFWa0gQnbSbQL7FNUn4K3OAyNL9DuCENVgf8Fz6oNyScuD.5LLhMu",
+    "FullName": "Nguyễn Tiến Phúc"
+  },
+  {
+    "Id": 3,
+    "Email": "quan@test.com",
+    "PasswordHash": "$2a$11$Xtr53RguAhot0n4SvfNOlOapa8sQAF9IisVsnwZDrU0da9aZPTjTm",
+    "FullName": "Bùi Minh Quân"
+  }
+]

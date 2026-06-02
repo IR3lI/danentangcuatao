@@ -1,0 +1,114 @@
+[
+  {
+    "EquipmentID": 1,
+    "EquipmentName": "M\u00E1y chi\u1EBFu Epson EB-X51",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "3LCD, 3800 lumens, XGA",
+    "Manufacturer": "Epson",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 2,
+    "EquipmentName": "Loa JBL Cinema SP8",
+    "Category": "Loa",
+    "TechnicalSpecs": "8 inch, 200W, 8\u03A9",
+    "Manufacturer": "JBL",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 3,
+    "EquipmentName": "Gh\u1EBF ng\u1ED3i r\u1EA1p VIP",
+    "Category": "GheNgoi",
+    "TechnicalSpecs": "Da cao c\u1EA5p, n\u1EC7m m\u00FAt, c\u00F3 tay v\u1ECBn",
+    "Manufacturer": "N\u1ED9i th\u1EA5t CineStar",
+    "Unit": "Chi\u1EBFc"
+  },
+  {
+    "EquipmentID": 4,
+    "EquipmentName": "B\u00F3ng \u0111\u00E8n m\u00E1y chi\u1EBFu ELPLP97",
+    "Category": "LinhKienDienTu",
+    "TechnicalSpecs": "4000h, 250W",
+    "Manufacturer": "Epson",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 5,
+    "EquipmentName": "M\u00E1y l\u00E0m b\u1ECFng ng\u00F4 Popcorn Pro 16",
+    "Category": "MayBong",
+    "TechnicalSpecs": "16oz, 220V, Inox 304",
+    "Manufacturer": "Popcorn Pro",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 6,
+    "EquipmentName": "M\u00E1y pha n\u01B0\u1EDBc ng\u1ECDt Cornelius",
+    "Category": "MayLamNuoc",
+    "TechnicalSpecs": "6 v\u00F2i, l\u00E0m l\u1EA1nh t\u1EF1 \u0111\u1ED9ng",
+    "Manufacturer": "Cornelius",
+    "Unit": "B\u1ED9"
+  },
+  {
+    "EquipmentID": 7,
+    "EquipmentName": "Amplifier Crown XLS 2502",
+    "Category": "LinhKienDienTu",
+    "TechnicalSpecs": "775W/ch, DSP",
+    "Manufacturer": "Crown",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 8,
+    "EquipmentName": "M\u00E0n h\u00ECnh chi\u1EBFu Harkness 14m",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "14m x 6m, Perlux HiWhite",
+    "Manufacturer": "Harkness",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 9,
+    "EquipmentName": "\u0110i\u1EC1u h\u00F2a Daikin Inverter 48000BTU",
+    "Category": "LinhKienDienTu",
+    "TechnicalSpecs": "48000BTU, R32, 3 pha",
+    "Manufacturer": "Daikin",
+    "Unit": "B\u1ED9"
+  },
+  {
+    "EquipmentID": 10,
+    "EquipmentName": "Gh\u1EBF ng\u1ED3i r\u1EA1p th\u01B0\u1EDDng",
+    "Category": "GheNgoi",
+    "TechnicalSpecs": "V\u1EA3i b\u1ECDc, n\u1EC7m m\u00FAt, g\u1EADp t\u1EF1 \u0111\u1ED9ng",
+    "Manufacturer": "N\u1ED9i th\u1EA5t CineStar",
+    "Unit": "Chi\u1EBFc"
+  },
+  {
+    "EquipmentID": 11,
+    "EquipmentName": "m\u00E1y chi\u1EBFu h\u00E3ng kh\u00F4ng bi\u1EBFt",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "",
+    "Manufacturer": "",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 12,
+    "EquipmentName": "m\u00E1y l\u00E0m b\u1ECFng h\u00E0ng nh\u00E1i 100%",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "test",
+    "Manufacturer": "test",
+    "Unit": "C\u00E1i"
+  },
+  {
+    "EquipmentID": 13,
+    "EquipmentName": "n",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "",
+    "Manufacturer": "",
+    "Unit": ""
+  },
+  {
+    "EquipmentID": 14,
+    "EquipmentName": "m\u00E1y chi\u1EBFu h\u00E3ng kh\u00F4ng bi\u1EBFt",
+    "Category": "MayChieu",
+    "TechnicalSpecs": "\u00E1dasdasdasd",
+    "Manufacturer": "adadadad",
+    "Unit": "C\u00E1i"
+  }
+]
